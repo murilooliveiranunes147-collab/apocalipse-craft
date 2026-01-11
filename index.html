@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>APOCALIPSE CRAFT</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  background:#070b08;
+  color:#fff;
+}
+header{
+  text-align:center;
+  padding:25px;
+  background:#0d1f14;
+  animation:zumbi 1.8s infinite alternate;
+}
+@keyframes zumbi{
+  from{box-shadow:0 0 10px #00ff6a}
+  to{box-shadow:0 0 28px #00ff6a}
+}
+.avatar{
+  width:120px;
+  height:120px;
+  border-radius:50%;
+  border:4px solid #00ff6a;
+  object-fit:cover;
+}
+h1{color:#00ff6a;margin:10px 0}
+nav button{
+  width:100%;
+  padding:14px;
+  margin:6px 0;
+  border:none;
+  border-radius:12px;
+  background:#00ff6a;
+  color:#000;
+  font-weight:bold;
+  cursor:pointer;
+}
+section{display:none;padding:20px}
+section.active{display:block}
+.card{
+  background:#0f2a1b;
+  padding:15px;
+  border-radius:14px;
+  margin-bottom:15px;
+}
+input,select,button{
+  width:100%;
+  padding:12px;
+  margin:6px 0;
+  border:none;
+  border-radius:10px;
+}
+button{
+  background:#00ff6a;
+  font-weight:bold;
+  cursor:pointer;
+}
+footer{
+  text-align:center;
+  font-size:12px;
+  color:#7cffb2;
+  padding:15px
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <img src="sua-foto.png" class="avatar">
+  <h1>APOCALIPSE CRAFT</h1>
+  <p>🧟 Servidor Bedrock • Kits OP</p>
+
+  <nav>
+    <button onclick="show('home')">🏠 Início</button>
+    <button onclick="show('loja')">💰 Loja</button>
+    <button onclick="show('pix')">💸 Pix</button>
+    <button onclick="window.open('https://discord.gg/J3yZ5Q3cJ')">💬 Discord</button>
+    <button onclick="window.open('https://www.tiktok.com/@murilox7k9')">🎵 TikTok</button>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="active">
+  <div class="card">
+    🔥 Kits OP • Eventos • Tema Zumbi • PvP insano
+  </div>
+</section>
+
+<!-- LOJA -->
+<section id="loja">
+
+  <div class="card">
+    <h3>🧨 KIT DIMA OP — R$10,00</h3>
+    <p>Full diamante encantado</p>
+  </div>
+
+  <div class="card">
+    <h3>🪓 KIT SERRA OP — R$20,00</h3>
+    <p>Kit OP avançado para PvP e base</p>
+  </div>
+
+  <div class="card">
+    <h3>📤 Enviar Comprovante</h3>
+
+    <input placeholder="Nick Minecraft" required>
+
+    <select required>
+      <option disabled selected>Kit comprado</option>
+      <option>Kit Dima OP</option>
+      <option>Kit Serra OP</option>
+    </select>
+
+    <input type="file" required>
+
+    <p style="font-size:13px;color:#7cffb2">
+      📩 Ao clicar no botão abaixo, você será direcionado
+      para o <b>Discord</b> para enviar o comprovante diretamente
+      na DM de:<br>
+      <b>murilo147__69240</b>
+    </p>
+
+    <button onclick="window.open('https://discord.com/users/1459691066667040934')">
+      🚀 Enviar comprovante no Discord
+    </button>
+  </div>
+
+</section>
+
+<!-- PIX -->
+<section id="pix">
+  <div class="card">
+    <h3>💸 PIX CAIXA</h3>
+    <p><b>02688235290</b></p>
+    <p>Pague e volte para enviar o comprovante.</p>
+  </div>
+</section>
+
+<footer>
+  © 2026 APOCALIPSE CRAFT
+</footer>
+
+<script>
+function show(id){
+  document.querySelectorAll("section")
+    .forEach(s=>s.classList.remove("active"));
+  document.getElementById(id)
+    .classList.add("active");
+}
+</script>
+
+</body>
+</html>
